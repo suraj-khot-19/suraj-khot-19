@@ -38,8 +38,8 @@
 
 <!-- 4. simple stats -->
 
-<h4>GitHub Stats :</h4>
-<img src="https://github-readme-stats.vercel.app/api?username=suraj-khot-19&show_icons=true&theme=dark" alt="GitHub Stats" />
+<!-- <h4>GitHub Stats :</h4>
+<img src="https://github-readme-stats.vercel.app/api?username=suraj-khot-19&show_icons=true&theme=dark" alt="GitHub Stats" /> -->
 
 <br>
  
@@ -54,8 +54,8 @@
 <!--
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suraj-khot-19&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact&exclude_repo=WhatsApp-Clone,flutter_intern,Amazon_Clone,Dart_Code,All_Widgets_Flutter,Food-Delivery-App,Library_App,Notes,Rest_Api_2,Rest_Api_1" />
 -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suraj-khot-19&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" />
-<br>
+<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suraj-khot-19&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" />
+<br> -->
 
 
 <!-- 7. Total visit Count -->
