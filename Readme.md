@@ -1,14 +1,13 @@
 <!-- 1. typing -->
 <div align="center">
 
-<p>  
+<p align="center">  
     
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Consolas&pause=1000&color=4A90E2&center=true&width=400&lines=Hi,+I'm+Suraj+Khot;I'm+Interested+In+Tech;)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=F700CF&width=435&lines=Hi%2C+I'm+Suraj+Khot;GenAI+Developer+at+TCS)](https://git.io/typing-svg)
 
-</p>
+<br>
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Consolas&pause=1000&color=4A90E2&center=true&width=400&lines=FullStack+Developer;MERN+%7c+Java+%7c+Spring-Boot+%7c+My-Sql;)
-
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=F78080FF&width=435&lines=Passionate+about+AI+Engineering;Building+intelligent+AI-powered+app)](https://git.io/typing-svg)
 </p>
 
 <br>
@@ -27,14 +26,14 @@
 
 <!-- 3. skills  -->
 
-<h4>Skills :</h4>
+<!-- <h4>Skills :</h4> -->
 <!--
 ![My Skills](https://skillicons.dev/icons?i=java,spring,python,mysql,html,css,javascript,react,hibernate,mongodb,express,nodejs,bootstrap,tailwind,github,git,postman,bash&perline=4)
--->
+
 
 ![My Skills](https://skillicons.dev/icons?i=nodejs,javascript,react,mongodb,express,java,spring,python,mysql,ai&perline=5)
 <br/>
-
+-->
 
 <!-- 4. simple stats -->
 
